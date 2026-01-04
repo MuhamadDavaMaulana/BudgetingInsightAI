@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginHorizontal="2dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="3dp"
+    app:strokeWidth="0dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <View
+            android:id="@+id/viewCategoryColor"
+            android:layout_width="5dp"
+            android:layout_height="45dp"
+            android:background="#00B894" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gaji Januari"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1A1C1E"
+                android:ellipsize="end"
+                android:maxLines="1"/>
+
+            <TextView
+                android:id="@+id/tvDateCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="04 Jan 2026 • Pemasukan"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"
+                android:textColor="#74777F"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Rp 5.000.000"
+            android:textColor="#2ECC71"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
